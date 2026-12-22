@@ -1,7 +1,12 @@
 {
-  "versione": "0.13.1",
-  "cartella": "0.13.1",
-  "pacchetto_minimo": "1.0.0",
+  "versione": "1.1.0",
+  "cartella": "1.1.0",
+  "pacchetto_minimo": "1.1.0",
+  "licenza": {
+    "versione": "1.0",
+    "file": "LICENSE",
+    "sha256": "d0c4fdc6cf8f74f8df366ad66c60d6290830c3d2d3f760582febfacda1d382da"
+  },
   "script": [
     {
       "id": "barra",
@@ -11,8 +16,8 @@
         "https://pst.giustizia.it/PST/*"
       ],
       "runAt": "document_idle",
-      "sha256": "9df93658a594584190af382e51900c2a99df372477904f8be35309a878065091",
-      "dimensione": 13630
+      "sha256": "97940050976de1558af6f85dd2b90972c945b337bcb5638653aeb678dd0eb3e1",
+      "dimensione": 13583
     },
     {
       "id": "cassazione",
@@ -31,8 +36,8 @@
         "https://servizipst.giustizia.it/PST/PAVVP/*"
       ],
       "runAt": "document_start",
-      "sha256": "d3f7cea956109bcc0f9e6756482e0bfadb573271df8c2d126085c5f2cc2bbd8d",
-      "dimensione": 197267
+      "sha256": "91ff1e7e14cd55416f8d173f63c89235a22c6f7ab43a273f6f7939a7b36275e8",
+      "dimensione": 197388
     }
   ]
 }

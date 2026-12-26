@@ -1,6 +1,6 @@
 {
-  "versione": "1.1.0",
-  "cartella": "1.1.0",
+  "versione": "1.1.1",
+  "cartella": "1.1.1",
   "pacchetto_minimo": "1.1.0",
   "licenza": {
     "versione": "1.0",
@@ -36,8 +36,8 @@
         "https://servizipst.giustizia.it/PST/PAVVP/*"
       ],
       "runAt": "document_start",
-      "sha256": "91ff1e7e14cd55416f8d173f63c89235a22c6f7ab43a273f6f7939a7b36275e8",
-      "dimensione": 197388
+      "sha256": "bd486e5180040b4a5cc49f6994c79f38c7d21e894c7865ea8c165cb6d02c8b4c",
+      "dimensione": 198984
     }
   ]
 }
